@@ -22,9 +22,9 @@ the newest build. Each release also carries the complete source of that build.
 
 | Document | What it covers |
 |---|---|
-| [SolidWaves User Guide](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves_User_Guide.pdf) | A ported box step by step, then lines and horns, then every tool, run and result |
+| [SolidWaves User Guide](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves_User_Guide.pdf) | How to use the software: Install, first projects and more complex designs |
 | [About SolidWaves](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/About_SolidWaves.pdf) | How the engine works, its accuracy and its current known limitations |
-| [SolidWaves Reference Suite](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves_Reference_Suite.pdf) | 15 published designs: their measured impedance and SPL next to SolidWaves, with every source |
+| [SolidWaves Reference Suite](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves_Reference_Suite.pdf) | 15 measured designs designs: their measured impedance and SPL compared with SolidWaves simulations. |
 
 The zip holds the same three documents in its folder `guides`, and seven example designs with starter projects in its
 folder `examples`.
@@ -61,4 +61,4 @@ See [CHANGELOG.md](CHANGELOG.md) for what each release changed. Third-party comp
 
 ## Credits
 
-SolidWaves is developed by TomhNZ together with Claude, Anthropic's AI assistant.
+SolidWaves is developed with help from Claude
