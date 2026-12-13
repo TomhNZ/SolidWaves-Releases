@@ -29,6 +29,10 @@ the newest build. Each release also carries the complete source of that build.
 The zip holds the same three documents in its folder `guides`, and seven example designs with starter projects in its
 folder `examples`.
 
+## Security
+SolidWaves is built without the ability to connect to the internet. The download zip is also checked by VirusTotal. The report for the current zip can be seen here:
+https://www.virustotal.com/gui/file/5792f5f73437581a5c74ca443222e634df6f2ba6ac4b35c85273734899a35a5d/detection
+
 ## Install
 
 1. Unzip the download anywhere. No installer and no admin rights are needed.
