@@ -58,3 +58,7 @@ wrong for designs unlike those tested, so check a new design against a measureme
 
 See [CHANGELOG.md](CHANGELOG.md) for what each release changed. Third-party components and their licences:
 `THIRD-PARTY.txt` in the zip.
+
+## Credits
+
+SolidWaves is developed by TomhNZ together with Claude, Anthropic's AI assistant.
