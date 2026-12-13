@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in SolidWaves does not work as described.
+labels: ["bug"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: From ? > About SolidWaves, for example 0.1 beta, build a1b2c3d.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps, one per line, from opening the project.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The text of the Log tab, copied. Screenshots go below.
+      render: text
+  - type: textarea
+    id: files
+    attributes:
+      label: Project file and screenshots
+      description: Drag the .sbox file and any screenshots here. Attach only designs you may share.
+  - type: input
+    id: computer
+    attributes:
+      label: Computer
+      description: Windows version, processor, memory, and whether Intel oneMKL is installed.
