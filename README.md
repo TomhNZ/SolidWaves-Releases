@@ -16,21 +16,24 @@ version 3 or later.
 ## Download
 
 **[SolidWaves-portable-windows.zip](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves-portable-windows.zip)**,
-the newest build. Each release also carries the complete source of that build.
+the newest build. The folder [`source`](source) holds the complete source of that build. Each release also carries it
+as a zip.
 
 ## Documentation
 
 | Document | What it covers |
 |---|---|
-| [SolidWaves User Guide](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves_User_Guide.pdf) | How to use the software: Install, first projects and more complex designs |
-| [About SolidWaves](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/About_SolidWaves.pdf) | How the engine works, its accuracy and its current known limitations |
-| [SolidWaves Reference Suite](https://github.com/TomhNZ/SolidWaves-Releases/releases/latest/download/SolidWaves_Reference_Suite.pdf) | 15 measured designs: their impedance and SPL compared with SolidWaves simulations. |
+| [SolidWaves User Guide](SolidWaves_User_Guide.pdf) | How to use the software: Install, first projects and more complex designs |
+| [About SolidWaves](About_SolidWaves.pdf) | How the engine works, its accuracy and its current known limitations |
+| [SolidWaves Reference Suite](SolidWaves_Reference_Suite.pdf) | 15 measured designs: their impedance and SPL compared with SolidWaves simulations. |
 
-The zip holds the same three documents in its folder `guides`, and seven example designs with starter projects in its
-folder `examples`.
+Each document opens in GitHub's viewer. The zip holds the same three in its folder `guides`, and seven example designs
+with starter projects in its folder `examples`.
 
 ## Security
-SolidWaves is built without the ability to connect to the internet. The download zip is also checked by VirusTotal. The report for the current zip can be seen here:
+
+SolidWaves is built without the ability to connect to the internet. The download zip is also checked by VirusTotal. The
+report for the current zip can be seen here:
 https://www.virustotal.com/gui/file/5792f5f73437581a5c74ca443222e634df6f2ba6ac4b35c85273734899a35a5d/detection
 
 ## Install

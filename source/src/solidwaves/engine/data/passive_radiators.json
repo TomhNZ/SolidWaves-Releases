@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Dayton Audio SS8-PR",
+    "type": "passive_radiator",
+    "Sp": 0.01986,
+    "Mmp": 0.085,
+    "Cmp": 0.000212,
+    "Rmp": 7.84,
+    "Xmech": 0.025,
+    "disk_mass": 0.046,
+    "disks": 5,
+    "nominal_size": "8\"",
+    "source": "Dayton Audio SS8-PR specification sheet. Five 46 g tuning disks."
+  },
+  {
+    "name": "Dayton Audio RSS210-PR",
+    "type": "passive_radiator",
+    "Sp": 0.0213,
+    "Mmp": 0.110,
+    "Cmp": 0.00061,
+    "Rmp": 1.26,
+    "Xmech": 0.020,
+    "disk_mass": 0.075,
+    "disks": 4,
+    "nominal_size": "8\"",
+    "source": "Dayton Audio RSS210-PR specification sheet. Four 75 g tuning disks."
+  },
+  {
+    "name": "Dayton Audio DSA215-PR",
+    "type": "passive_radiator",
+    "Sp": 0.02112,
+    "Mmp": 0.067,
+    "Cmp": 0.00058,
+    "Rmp": 1.4,
+    "Xmech": 0.011,
+    "disk_mass": 0.0,
+    "disks": 0,
+    "nominal_size": "8\"",
+    "source": "Dayton Audio DSA215-PR specification sheet. Mass added on the rear screw."
+  }
+]

@@ -1,0 +1,35 @@
+# Full lock of the Phase 0 engine + test environment (Python 3.13), generated with pip freeze from a
+# clean virtual environment built from requirements/engine.in. Install with: pip install -r requirements/lock-engine.txt
+bempp-cl==0.4.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.67.0
+gmsh==4.15.2
+iniconfig==2.3.1
+intel-cmplr-lib-ur==2026.2.0
+intel-openmp==2026.2.0
+kiwisolver==1.5.1
+llvmlite==0.50.0
+markdown-it-py==4.2.0
+matplotlib==3.11.2
+mdurl==0.1.2
+meshio==5.3.5
+mkl==2026.2.1
+numba==0.68.0
+numpy==2.5.4
+packaging==26.3
+pillow==13.0.0
+pluggy==1.7.0
+pyamg==5.3.0
+pydiso==0.3.1
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+rich==15.0.0
+scikit-fem==12.0.2
+scipy==1.18.1
+six==1.17.0
+tbb==2023.2.0
+tcmlib==1.6.0
+umf==1.2.0

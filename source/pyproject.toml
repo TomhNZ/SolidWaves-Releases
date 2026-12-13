@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solidwaves"
+version = "0.1.0b1"
+description = "SolidWaves: loudspeaker enclosure simulation from CAD models"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy", "scipy", "gmsh", "scikit-fem", "pyamg", "bempp-cl", "numba", "matplotlib",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6", "vtk", "QtAwesome"]
+test = ["pytest", "pytest-qt"]
+
+[project.scripts]
+solidwaves = "solidwaves.app.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"solidwaves.engine.data" = ["*.json", "measured/*.frd", "measured/*.zma", "measured/*.json"]
+"solidwaves.app" = ["*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "slow: long-running field solves (3D FEM, BEM sweeps); deselect with -m 'not slow'",
+  "gui: drives the real window (needs a display with OpenGL 3.2; on Linux use xvfb-run)",
+  "serial: run alone after the parallel run (-m serial, without -n): checks of measured run times",
+  "heavy: engine checks against references (FEM, Hornresp, measurements, the big designs): CI runs them when the engine changes and on releases",
+  "core: tier 1 of tests/tiers.json, the gate before a push to main (under 10 min)",
+  "feature: tier 2, before a release (about 30 min)",
+  "validation: tier 3, by area and monthly; never blocks a push or release",
+  "area_paths", "area_ui", "area_tier1", "area_tier2", "area_references", "area_dsp", "area_geometry", "area_harness", "area_unlisted",
+  "style_physics", "style_engine", "style_window", "style_validation", "style_unlisted",
+]
+addopts = "-ra --durations=15"

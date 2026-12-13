@@ -1,0 +1,36 @@
+SolidWaves portable build - licences
+=============================
+
+SolidWaves itself is free software under the GNU General Public License, version 3 or later (LICENSE).
+Its complete source code is published next to every public download (SolidWaves-source.zip).
+
+The build bundles these components, each under its own licence:
+
+  Gmsh 4.15.2                 GPL-2.0-or-later   source: gmsh-4.15.2-source.tgz next to the download,
+                                                 and https://gmsh.info
+  Qt 6 / PySide6 / shiboken6  LGPL-3.0           https://download.qt.io/official_releases/QtForPython/
+    6.12.0                                       https://download.qt.io/official_releases/qt/6.12/
+  VTK 9.7.1                   BSD-3-Clause       https://vtk.org
+  NumPy, SciPy (OpenBLAS)     BSD-3-Clause       https://numpy.org, https://scipy.org
+  scikit-fem                  BSD-3-Clause       https://github.com/kinnala/scikit-fem
+  pydiso 0.3.1                MIT                https://github.com/simpeg/pydiso
+  Intel oneMKL 2026.2 and     Not in the public build. Only in builds made with SOLIDWAVES_BUNDLE_MKL=1:
+    Intel OpenMP              Intel Simplified Software License, binary only, redistributed unmodified.
+    (mkl_*.dll, libiomp5md)   Its terms: _internal/licenses/intel-mkl/LICENSE.txt.
+                              The public build uses an MKL the user installs. The User Guide shows how.
+  PyAMG                       MIT                https://github.com/pyamg/pyamg
+  bempp-cl                    MIT                https://github.com/bempp/bempp-cl
+  Numba, llvmlite (LLVM)      BSD-2-Clause, Apache-2.0 with LLVM exception
+  oneTBB 2023.2 (tbb12.dll)   Apache-2.0         https://github.com/uxlfoundation/oneTBB (Numba's thread pool)
+  meshio                      MIT                https://github.com/nschloe/meshio
+  Matplotlib 3.11             Matplotlib License (PSF-based)   https://matplotlib.org
+    with contourpy, kiwisolver, cycler (BSD-3-Clause), fonttools, pyparsing (MIT),
+    Pillow (MIT-CMU), python-dateutil (Apache-2.0 and BSD-3-Clause)
+  QtAwesome                   MIT; icon fonts under SIL OFL 1.1, Apache-2.0, MIT and CC BY 4.0
+  Mesa 26.1.8 (mesa folder)   MIT (llvmpipe uses LLVM: Apache-2.0 with LLVM exception)
+                              build: https://github.com/pal1000/mesa-dist-win, source: https://mesa3d.org
+  Python 3.13                 PSF License        https://python.org
+  PyInstaller bootloader      GPL-2.0 with the bootloader exception
+
+The Qt and PySide6 libraries are separate DLLs in the _internal folder; you may replace them with
+your own builds of the same version.

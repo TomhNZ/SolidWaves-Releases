@@ -1,0 +1,14 @@
+# Top-level dependencies of the engine and test suite (Phase 0). Pinned to the validated versions;
+# the full lock with every transitive package is lock-engine.txt.
+numpy==2.5.4
+scipy==1.18.1
+gmsh==4.15.2
+scikit-fem==12.0.2
+pyamg==5.3.0
+bempp-cl==0.4.2
+numba==0.68.0
+meshio==5.3.5
+matplotlib==3.11.2
+pydiso==0.3.1                   # Tier 2 sparse solver, MKL PARDISO (engine/sparse_solve.py); SuperLU without it
+mkl==2026.2.1
+pytest==9.1.1
